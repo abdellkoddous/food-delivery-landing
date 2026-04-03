@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicioso | Comida a domicilio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50">
+  <nav class="flex justify-between items-center px-8 py-6 bg-white shadow-sm fixed w-full z-50">
+    <div class="text-2xl font-bold text-orange-500">Delicioso.</div>
+    
+    <ul class="hidden md:flex space-x-8 font-medium text-gray-700">
+        <li><a href="#" class="hover:text-orange-500 transition">Inicio</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition">Menú</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition">Ofertas</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition">Contacto</a></li>
+    </ul>
+
+    <button class="bg-orange-500 text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-600 transition">
+        Pedir ahora
+    </button>
+</nav>
+<section class="pt-32 pb-16 px-8 md:px-20">
+  <div class="container mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div>
+          <h1 class="text-5xl md:text-7xl font-bold text-gray-900 leading-tight">
+              La comida más <span class="text-orange-500">fresca</span> en tu puerta.
+          </h1>
+          <p class="mt-6 text-gray-600 text-lg">
+              Pide de los mejores restaurantes locales con entrega rápida y gratuita en tu primer pedido.
+          </p>
+          <div class="mt-8 flex space-x-4">
+              <button class="bg-gray-900 text-white px-8 py-3 rounded-lg shadow-lg hover:bg-gray-800">Explorar menú</button>
+              <button class="border-2 border-gray-200 px-8 py-3 rounded-lg hover:border-orange-500 transition">Saber más</button>
+          </div>
+      </div>
+
+      <div class="relative">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1000" alt="Food" class="rounded-3xl shadow-2xl">
+          <div class="absolute -bottom-5 -left-5 bg-white p-4 rounded-xl shadow-xl flex items-center space-x-3 border border-orange-100">
+              <div class="bg-green-100 p-2 rounded-full text-green-600">⭐ 4.9</div>
+              <p class="font-bold text-sm text-gray-800">Calidad Premium</p>
+          </div>
+      </div>
+  </div>
+</section>
+<section class="py-20 px-8 bg-white">
+  <div class="container mx-auto">
+      <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900">¿Por qué elegir Delicioso?</h2>
+          <p class="text-gray-500 mt-4">Ofrecemos la mejor experiencia de usuario en cada pedido.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-10">
+          <div class="p-8 rounded-2xl bg-gray-50 hover:bg-orange-50 hover:-translate-y-2 transition duration-300 group shadow-sm border border-gray-100">
+              <div class="w-14 h-14 bg-orange-100 rounded-lg flex items-center justify-center mb-6 group-hover:bg-orange-500 transition">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8 text-orange-600 group-hover:text-white transition">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+              </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3">Envío Rápido</h3>
+              <p class="text-gray-600">Tu comida llega caliente y en menos de 30 minutos a tu puerta.</p>
+          </div>
+
+          <div class="p-8 rounded-2xl bg-gray-50 hover:bg-orange-50 hover:-translate-y-2 transition duration-300 group shadow-sm border border-gray-100">
+              <div class="w-14 h-14 bg-orange-100 rounded-lg flex items-center justify-center mb-6 group-hover:bg-orange-500 transition">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8 text-orange-600 group-hover:text-white transition">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5a.75.75 0 01.75-.75h3a.75.75 0 01.75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349m-16.5 11.65V9.35m0 0a3.001 3.001 0 003.75-.615A2.993 2.993 0 009.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 002.25 1.016c.896 0 1.7-.393 2.25-1.016a3.001 3.001 0 003.75.614m-16.5 0a3.004 3.004 0 01-.621-1.264l1.518-4.551a.75.75 0 01.7-.519h12.404a.75.75 0 01.7.52l1.518 4.552a3.004 3.004 0 01-.622 1.264m-16.5 0H2.36m3.44 0h11.14m-2.25 0V11.25a.75.75 0 00-.75-.75h-3a.75.75 0 00-.75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64" />
+              </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3">Ingredientes Frescos</h3>
+              <p class="text-gray-600">Trabajamos solo con proveedores locales de alta calidad.</p>
+          </div>
+
+          <div class="p-8 rounded-2xl bg-gray-50 hover:bg-orange-50 hover:-translate-y-2 transition duration-300 group shadow-sm border border-gray-100">
+              <div class="w-14 h-14 bg-orange-100 rounded-lg flex items-center justify-center mb-6 group-hover:bg-orange-500 transition">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8 text-orange-600 group-hover:text-white transition">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15A2.25 2.25 0 0 0 2.25 6.75v10.5a2.25 2.25 0 0 0 2.25 2.25Z" />
+                  </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3">Pago Seguro</h3>
+              <p class="text-gray-600">Aceptamos Bizum, tarjetas y pagos contra reembolso.</p>
+          </div>
+      </div>
+  </div>
+</section>
+<footer class="bg-gray-900 text-gray-300 px-8 py-16">
+  <div class="container mx-auto grid grid-cols-2 md:grid-cols-4 gap-12">
+      <div class="col-span-2 md:col-span-1">
+          <div class="text-3xl font-bold text-orange-500">Delicioso.</div>
+          <p class="mt-4 text-gray-400">Pidiendo felicidad desde 2023. Los mejores restaurantes de tu ciudad.</p>
+      </div>
+
+      <div>
+          <h4 class="font-semibold text-white mb-4">Empresa</h4>
+          <ul class="space-y-3">
+              <li><a href="#" class="hover:text-orange-400 transition">Sobre nosotros</a></li>
+              <li><a href="#" class="hover:text-orange-400 transition">Carreras</a></li>
+              <li><a href="#" class="hover:text-orange-400 transition">Prensa</a></li>
+          </ul>
+      </div>
+
+      <div>
+          <h4 class="font-semibold text-white mb-4">Soporte</h4>
+          <ul class="space-y-3">
+              <li><a href="#" class="hover:text-orange-400 transition">Preguntas frecuentes</a></li>
+              <li><a href="#" class="hover:text-orange-400 transition">Contacto</a></li>
+              <li><a href="#" class="hover:text-orange-400 transition">Aviso Legal</a></li>
+          </ul>
+      </div>
+  </div>
+
+  <div class="container mx-auto mt-12 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+      &copy; 2023 Delicioso S.L. Todos los derechos reservados. Desarrollado con ❤️ para ti.
+  </div>
+</footer> 
+<script>
+  const navbar = document.querySelector('nav');
+
+  window.onscroll = function() {
+      if (window.scrollY > 50) {
+          navbar.classList.add('shadow-md', 'bg-white/90', 'backdrop-blur-md');
+          navbar.classList.remove('bg-white');
+      } else {
+          navbar.classList.remove('shadow-md', 'bg-white/90', 'backdrop-blur-md');
+          navbar.classList.add('bg-white');
+      }
+  };
+  
+</script>
+    </body>
+</html>
